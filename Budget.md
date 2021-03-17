@@ -1,1 +1,1 @@
-?
+Approximate budget calculated for a remote team.
